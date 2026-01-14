@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This Is Me – Personal Information</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="book-container">
+    <div class="page">
+
+        <h1>This Is Me</h1>
+        <h2>Personal Information</h2>
+
+        <p>This section helps your teacher and classmates know you better.</p>
+
+        <form>
+
+            <label for="fullName">Full Name</label>
+            <input 
+                type="text" 
+                id="fullName" 
+                name="fullName" 
+                placeholder="Enter your full name"
+            >
+
+            <label for="nickname">Nickname</label>
+            <input 
+                type="text" 
+                id="nickname" 
+                name="nickname" 
+                placeholder="What do people call you?"
+            >
+
+            <label for="age">Age</label>
+            <input 
+                type="number" 
+                id="age" 
+                name="age" 
+                placeholder="Your age"
+            >
+
+            <label for="hobby">Hobbies / Interests</label>
+            <textarea 
+                id="hobby" 
+                name="hobby" 
+                placeholder="Tell us about your hobbies"
+            ></textarea>
+
+            <label for="expectations">What do you expect from this course?</label>
+            <textarea 
+                id="expectations" 
+                name="expectations" 
+                placeholder="Write your expectations"
+            ></textarea>
+
+            <button type="button" onclick="goNext()">Continue</button>
+
+        </form>
+
+    </div>
+</div>
+
+<script>
+    function goNext() {
+        window.location.href = "unit1.html";
+    }
+</script>
+
+</body>
+</html>

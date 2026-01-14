@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1 – Alphabet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="book-container">
+    <div class="page scroll-page">
+
+        <h1>Unit 1</h1>
+        <h2>Alphabet</h2>
+
+        <p>The English alphabet has 26 letters.</p>
+
+        <hr>
+
+        <!-- ================= ALPHABET ================= -->
+        <h3>Alphabet (A–Z)</h3>
+
+        <div class="alphabet-grid">
+            A B C D E F G<br>
+            H I J K L M N<br>
+            O P Q R S T U<br>
+            V W X Y Z
+        </div>
+
+        <hr>
+
+        <!-- ================= VOWELS ================= -->
+        <h3>Vowels</h3>
+        <p>The vowels in English are:</p>
+
+        <div class="letters-box vowels">
+            A – E – I – O – U
+        </div>
+
+        <hr>
+
+        <!-- ================= CONSONANTS ================= -->
+        <h3>Consonants</h3>
+        <p>The remaining letters are consonants:</p>
+
+        <div class="letters-box consonants">
+            B C D F G H J K L M N<br>
+            P Q R S T V W X Y Z
+        </div>
+
+        <hr>
+
+        <!-- ================= ACTIVITY ================= -->
+        <h3>Activity</h3>
+        <p>Select if the letter is a vowel or a consonant.</p>
+
+        <div class="activity">
+
+            <div class="question">
+                <label for="a1">A</label>
+                <select id="a1">
+                    <option value="">Choose</option>
+                    <option value="vowel">Vowel</option>
+                    <option value="consonant">Consonant</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label for="a2">B</label>
+                <select id="a2">
+                    <option value="">Choose</option>
+                    <option value="vowel">Vowel</option>
+                    <option value="consonant">Consonant</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label for="a3">E</label>
+                <select id="a3">
+                    <option value="">Choose</option>
+                    <option value="vowel">Vowel</option>
+                    <option value="consonant">Consonant</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button onclick="checkAlphabet()">Check answers</button>
+
+        <p id="result"></p>
+
+        <!-- ================= NAVIGATION ================= -->
+        <div class="navigation">
+            <button onclick="goBack()">⬅ Back</button>
+            <button onclick="goNext()">Next ➡</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function checkAlphabet() {
+        let score = 0;
+
+        if (document.getElementById("a1").value === "vowel") score++;
+        if (document.getElementById("a2").value === "consonant") score++;
+        if (document.getElementById("a3").value === "vowel") score++;
+
+        const result = document.getElementById("result");
+
+        if (score === 3) {
+            result.textContent = "✔️ Great job! All answers are correct.";
+            result.style.color = "green";
+        } else {
+            result.textContent = "❌ Some answers are incorrect. Try again.";
+            result.style.color = "red";
+        }
+    }
+
+    function goBack() {
+        window.location.href = "unit1-greetings.html";
+    }
+
+    function goNext() {
+        window.location.href = "unit1.html";
+    }
+</script>
+
+</body>
+</html>

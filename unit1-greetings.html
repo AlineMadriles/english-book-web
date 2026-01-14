@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit 1 – Greetings</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="book-container">
+    <div class="page">
+
+        <h1>Unit 1</h1>
+        <h2>Greetings & Farewells</h2>
+
+        <p>Select the correct meaning for each greeting.</p>
+
+        <hr>
+
+        <!-- ================= ACTIVITY ================= -->
+        <div class="activity">
+
+            <div class="question">
+                <label for="q1">Hi</label>
+                <select id="q1">
+                    <option value="">Choose</option>
+                    <option value="hello">Hello</option>
+                    <option value="greeting">Greeting</option>
+                    <option value="bye">Goodbye</option>
+                </select>
+
+            </div>
+
+            <div class="question">
+                <label for="q2">Bye</label>
+                <select id="q2">
+                    <option value="">Choose</option>
+                    <option value="bye">Goodbye</option>
+                    <option value="farewell">Farewell</option>
+                    <option value="hello">Hello</option>
+                </select>
+            </div>
+
+            <div class="question">
+                <label for="q3">Nice to meet you</label>
+                <select id="q3">
+                    <option value="">Choose</option>
+                    <option value="intro">Introduction</option>
+                    <option value="greeting">Greeting</option>
+                    <option value="apology">Apology</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button onclick="checkAnswers()">Check answers</button>
+
+        <p id="result"></p>
+
+        <hr>
+
+        <!-- ================= READING ================= -->
+        <h2>Reading</h2>
+        <p><strong>Read the following conversations and practice with a partner.</strong></p>
+
+        <div class="reading">
+
+            <img src="greetings.jpeg" alt="Greetings conversation" class="reading-img">
+
+            <p>
+                <strong>A:</strong> Hi! My name is Andrew.<br>
+                <strong>B:</strong> Hello! Nice to meet you, I am Jenny.
+                <strong>A:</strong> Hey! What’s your name?<br>
+                <strong>B:</strong> Hi! My name is Josephine.<br>
+                <strong>A:</strong> Glad to meet you, Josephine. I’m Karla.
+                <strong>A:</strong> Hello! How you doing?<br>
+                <strong>B:</strong> Fine, and you?<br>
+                <strong>A:</strong> Great! By the way, this is my friend Thomas.<br>
+                <strong>B:</strong> Nice to meet you. I am Susan.<br>
+                <strong>C:</strong> Nice to meet you too.
+            </p>
+        </div>
+        <hr>
+
+        <!-- ================= NAVIGATION ================= -->
+        <div class="navigation">
+            <button onclick="goBack()">⬅ Back</button>
+            <button id="nextBtn" onclick="goNext()" disabled>Next ➡</button>
+        </div>
+
+    </div>
+</div>
+
+<script>
+    function checkAnswers() {
+        let score = 0;
+
+        const answers = {
+            q1: ["hello", "greeting"],
+            q2: ["bye", "farewell"],
+            q3: ["intro", "greeting"]
+        };
+
+        if (answers.q1.includes(document.getElementById("q1").value)) score++;
+        if (answers.q2.includes(document.getElementById("q2").value)) score++;
+        if (answers.q3.includes(document.getElementById("q3").value)) score++;
+
+        const result = document.getElementById("result");
+        const nextBtn = document.getElementById("nextBtn");
+
+        if (score === 3) {
+            result.textContent = "✔️ Excellent! All answers are correct.";
+            result.style.color = "green";
+            nextBtn.disabled = false;
+        } else {
+            result.textContent = "❌ Some answers are incorrect. Try again.";
+            result.style.color = "red";
+        }
+    }
+
+    function goBack() {
+        window.location.href = "unit1.html";
+    }
+
+    function goNext() {
+        window.location.href = "unit1-alphabet.html";
+    }
+</script>
+
+</body>
+</html>

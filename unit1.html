@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Unit 1 – English I</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="book-container">
+        <div class="page">
+
+            <h1>Unit 1</h1>
+            <h2>Greetings & Basic Information</h2>
+
+            <p>
+                In this unit you will learn how to greet people, 
+                introduce yourself and use basic English expressions.
+            </p>
+
+            <hr>
+
+            <h3>Topics</h3>
+            <ul>
+                <li>Greetings & Farewells</li>
+                <li>Alphabet</li>
+                <li>Numbers</li>
+                <li>Verb To Be</li>
+            </ul>
+
+            <div class="navigation">
+                <button onclick="goHome()">⬅ Cover</button>
+                <button onclick="goGreetings()">Start Unit ➡</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function goHome() {
+            window.location.href = "index.html";
+        }
+
+        function goGreetings() {
+            window.location.href = "unit1-greetings.html";
+        }
+    </script>
+
+</body>
+</html>
